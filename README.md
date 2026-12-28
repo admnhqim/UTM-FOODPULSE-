@@ -13,20 +13,23 @@
 
 | NAME | STAKEHOLDER | POSITION | RESPONSIBILITY |
 | :--- | :--- | :--- | :--- |
-| | | | |
-| | | | |
-| | | | |
+| Muhammad Amier Bin Miswan Hanis | SRC OF UTM 25/26 | Head Department Of Student Welfare And Mental Health  |  |
+| Ainur Shahirah Binti Shahid | Customer | Student Of UTM | Provide Feedback On the Food Around UTM |
+| Abang ARRayyan | Arrayyan Restaurant Staff | Staff | Provide Accurate and up to date information about their menu items |
 | | | | |
 
 ## TASKS LOG
 
 | NO | DATE | MEMBER NAME | TASKS | STATUS |
 | :---: | :---: | :--- | :--- | :---: |
-| 1 | 15/12/2026 | ALL | DECIDING THE PROJECT | COMPLETED |
-| 2 | 16/12/2026 | ALL | DIVIDING A TASK | COMPLETED |
-| 3 |  | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+| 1 | 15/12/2026 | Adam,Chen,Alya,Mai | decide the project plan | COMPLETED |
+| 2 | 16/12/2026 | Adam,Chen,Alya,Mai | divide the task for each part | COMPLETED |
+| 3 | 20/12/2026 | alya | create and spread google form | COMPLETED |
+| 4 | 20/12/2026 | adam | create cover page for google form | COMPLETED |
+| 5 | 20/12/2026 | adam | create github repositories for project tasks log | COMPLETED |
+| 6 | 25/12/2026 | adam,chen,alya,mai | meeting and interview stakeholder1,Encik | COMPLETED |
+| 7 | 28/12/2026 | adam,chen,alya,mai | meeting and interview stakeholder2,Encik | COMPLETED |
+| 8 | 28/12/2026 |  |  | COMPLETED |
 
 ## PROJECT DOCUMENTATION LINK
+...

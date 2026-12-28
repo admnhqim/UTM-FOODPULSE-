@@ -1,26 +1,32 @@
 # UTM-FOODPULSE-
 
-GROUP MEMBERS
-| NAME | 
+## GROUP MEMBERS
+
+| NAME |
+| :--- |
 | ADAM NUR HAQIM BIN ABDUL MUTALIB |
 | BEH YI CHEN |
-| ALYA FAQIHAH BINTI AHMAD FIRDAUS | 
+| ALYA FAQIHАH BINTI AHMAD FIRDAUS |
 | NURUL ALIYYAH MAISARAH BINTI ZAINUDIN |
 
-STAKEHOLDER
+## STAKEHOLDER
+
 | NAME | STAKEHOLDER | POSITION | RESPONSIBILITY |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| :--- | :--- | :--- | :--- |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
 
-TASKS LOG
-| NO | DATE | MEMBER NAME | TASKS | STATUS |  
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+## TASKS LOG
 
-PROJECT DOCUMENTATION
+| NO | DATE | MEMBER NAME | TASKS | STATUS |
+| :---: | :---: | :--- | :--- | :---: |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
+##PROJECT DOCUMENTATION LINK

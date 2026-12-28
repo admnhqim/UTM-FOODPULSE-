@@ -13,7 +13,7 @@
 
 | NAME | STAKEHOLDER | POSITION | RESPONSIBILITY |
 | :--- | :--- | :--- | :--- |
-| Muhammad Amier Bin Miswan Hanis | SRC OF UTM 25/26 | Head Department Of Student Welfare And Mental Health  |  |
+| Muhammad Amier Bin Miswan Hanis | SRC OF UTM 25/26 | Head Department Of Student Welfare And Mental Health department | Help Student welfare around UTM |
 | Ainur Shahirah Binti Shahid | Customer | Student Of UTM | Provide Feedback On the Food Around UTM |
 | Abang ARRayyan | Arrayyan Restaurant Staff | Staff | Provide Accurate and up to date information about their menu items |
 | | | | |

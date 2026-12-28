@@ -22,11 +22,11 @@
 
 | NO | DATE | MEMBER NAME | TASKS | STATUS |
 | :---: | :---: | :--- | :--- | :---: |
-| | | | | |
-| | | | | |
-| | | | | |
+| 1 | 15/12/2026 | ALL | DECIDING THE PROJECT | COMPLETED |
+| 2 | 16/12/2026 | ALL | DIVIDING A TASK | COMPLETED |
+| 3 |  | | | |
 | | | | | |
 | | | | | |
 | | | | | |
 
-##PROJECT DOCUMENTATION LINK
+## PROJECT DOCUMENTATION LINK

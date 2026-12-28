@@ -27,8 +27,8 @@
 | 3 | 20/12/2026 | alya | create and spread google form | COMPLETED |
 | 4 | 20/12/2026 | adam | create cover page for google form | COMPLETED |
 | 5 | 20/12/2026 | adam | create github repositories for project tasks log | COMPLETED |
-| 6 | 25/12/2026 | adam,chen,alya,mai | meeting and interview stakeholder1,Encik | COMPLETED |
-| 7 | 28/12/2026 | adam,chen,alya,mai | meeting and interview stakeholder2,Encik | COMPLETED |
+| 6 | 25/12/2026 | adam,chen,alya,mai | meeting and interview stakeholder1,Muhammad Amier Bin Miswan Hanis(SRC OF UTM 25/26) | COMPLETED |
+| 7 | 28/12/2026 | adam,chen,alya,mai | meeting and interview stakeholder2,Abang ARRayyan(Arrayyan Restaurant Staff) | COMPLETED |
 | 8 | 28/12/2026 |  |  | COMPLETED |
 
 ## PROJECT DOCUMENTATION LINK
